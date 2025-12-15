@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/ayaz/Desktop/library-management-system/lib/utils.ts"],"sourcesContent":["import { clsx, type ClassValue } from 'clsx'\nimport { twMerge } from 'tailwind-merge'\n\nexport function cn(...inputs: ClassValue[]) {\n  return twMerge(clsx(inputs))\n}\n"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEO,SAAS,GAAG,GAAG,MAAoB;IACxC,OAAO,IAAA,oOAAO,EAAC,IAAA,8LAAI,EAAC;AACtB"}},
+    {"offset": {"line": 19, "column": 0}, "map": {"version":3,"sources":["file:///home/ayaz/Desktop/library-management-system/components/ui/spinner.tsx"],"sourcesContent":["import { Loader2Icon } from 'lucide-react'\n\nimport { cn } from '@/lib/utils'\n\nfunction Spinner({ className, ...props }: React.ComponentProps<'svg'>) {\n  return (\n    <Loader2Icon\n      role=\"status\"\n      aria-label=\"Loading\"\n      className={cn('size-4 animate-spin', className)}\n      {...props}\n    />\n  )\n}\n\nexport { Spinner }\n"],"names":[],"mappings":";;;;;AAAA;AAEA;;;;AAEA,SAAS,QAAQ,EAAE,SAAS,EAAE,GAAG,OAAoC;IACnE,qBACE,8WAAC,wTAAW;QACV,MAAK;QACL,cAAW;QACX,WAAW,IAAA,kHAAE,EAAC,uBAAuB;QACpC,GAAG,KAAK;;;;;;AAGf"}},
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///home/ayaz/Desktop/library-management-system/app/books/loading.tsx"],"sourcesContent":["import { Spinner } from \"@/components/ui/spinner\";\nimport { Loader2 } from \"lucide-react\";\n\nexport default function Loading() {\n  return (\n    <div className=\"flex items-center justify-center h-screen\">\n      <Spinner />\n\n    </div>\n  )\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAGe,SAAS;IACtB,qBACE,8WAAC;QAAI,WAAU;kBACb,cAAA,8WAAC,uIAAO;;;;;;;;;;AAId"}}]
+}
